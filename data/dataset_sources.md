@@ -1,0 +1,8 @@
+# Provenance and audit
+The sole source is the user-supplied Excel workbook, preserved as Loan_Lottery_original.xlsx. Its README gives the scenario, mission and required visualizations. Its Data sheet has 840 raw records and 11 fields. Publisher, external download URL, data-generation process, observation dates, redistribution licence and borrower identifiers are undocumented. Confirm permission before publishing the original workbook externally.
+## Reconciliation
+Five raw records are exact duplicates. There are 40 records beyond the 800 distinct loan IDs. Correct formats and normalize purpose before checking all analytical fields within each ID. No analytical conflicts remain after normalization. Remarks and a constant verification field are omitted from modeling. Original rows remain in the workbook.
+## Income period
+The README defines monthly debt but leaves the period of income unspecified. Large income records above 300,000 are all divisible by 12 (93 unique loans). As recorded is scenario A. Scenario B divides those amounts by 12. This rule is heuristic, may miss smaller annual incomes and may misclassify high monthly incomes. Raw income and both ratios are in the CSV. Loan amount uses the rupee indication from the currency strings; the workbook does not separately document units for every field.
+## Limits
+All associations describe the supplied educational data. Protected characteristics, dates, rejected applications and borrower IDs are unavailable. Sample selection, repeat borrowers, generalization over time and demographic fairness cannot be evaluated. The review exercise ranks historical records for discussion.

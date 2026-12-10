@@ -1,0 +1,51 @@
+{
+  "n": 800,
+  "defaults": 90,
+  "raw": 840,
+  "flagged": 93,
+  "score_missing": 57,
+  "years_missing": 64,
+  "incomplete": 114,
+  "k": 5,
+  "sil": 0.16774200875247833,
+  "ari": 0.19902985902878095,
+  "variance": [
+    0.2445675547450007,
+    0.1740413746891315
+  ],
+  "test_defaults": 22,
+  "matrices": {
+    "Income alone": [
+      [
+        178,
+        0
+      ],
+      [
+        22,
+        0
+      ]
+    ],
+    "Multiple logistic": [
+      [
+        173,
+        5
+      ],
+      [
+        19,
+        3
+      ]
+    ],
+    "Decision tree": [
+      [
+        174,
+        4
+      ],
+      [
+        15,
+        7
+      ]
+    ]
+  },
+  "upper_fence": 1667576.375,
+  "amount_flags": 33
+}

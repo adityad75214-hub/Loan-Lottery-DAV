@@ -1,0 +1,17 @@
+analysis_field,source_field,definition
+id,LoanID,Public case identifier; used for deduplication and tie breaks
+income_raw,Income,Reported monetary amount; period unspecified; currency formatting removed
+emi,EMI_debt,Monthly debt obligations in workbook monetary units
+amount,Amt,Recorded loan principal
+months,Tenure(m),Loan term in months
+score,CIBIL,Credit score; missing markers become blank
+years,yrs_emp,Years employed; missing markers become blank
+purpose,Purpose,"Normalized Auto, Business, Education, Home or Personal"
+default,Defaulted,1 default recorded; 0 no default recorded
+possible_annual,Income,Scenario flag: above 300000 and divisible by 12
+income_monthly,Income,Scenario B assumed monthly income
+ratio_raw,EMI_debt / Income,Scenario A ratio
+debt_ratio,emi / income_monthly,Scenario B monthly obligations divided by assumed monthly income
+amount_to_income,amount / (12 × income_monthly),Principal relative to assumed annual income
+outcome,Defaulted,Readable class label
+omitted,"rm, ver",Remarks and constant B-07 field retained only in original

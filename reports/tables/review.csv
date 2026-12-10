@@ -1,0 +1,4 @@
+rule,reviewed,defaults_found,defaults_missed
+Lower income,40,6,16
+Higher debt ratio,40,13,9
+Multiple logistic,40,12,10
