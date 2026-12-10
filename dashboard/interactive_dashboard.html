@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Loan Lottery · Dashboard</title>
+<style>html,body{margin:0;width:100%;height:100%;background:#f5f7fb;font:16px system-ui}iframe{display:block;width:100%;height:100%;border:0}#status{padding:24px}iframe[hidden]{display:none}</style>
+<div id="status" role="status">Loading original dashboard…</div><iframe id="dashboard" title="Loan Lottery dashboard" hidden></iframe>
+<script>window.loanDashboardParts=[];</script>
+<script src="assets/dashboard_part_1.js"></script><script src="assets/dashboard_part_2.js"></script><script src="assets/dashboard_part_3.js"></script>
+<script>
+(async()=>{try{
+if(window.loanDashboardParts.length!==3)throw new Error('Missing dashboard assets. Download the entire repository, not only this HTML file.');
+const bytes=Uint8Array.from(atob(window.loanDashboardParts.join('')),c=>c.charCodeAt(0));
+const html=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+const frame=document.getElementById('dashboard');frame.srcdoc=html;frame.hidden=false;document.getElementById('status').remove();
+}catch(e){document.getElementById('status').textContent='Could not open the dashboard: '+e.message;}})();
+</script></html>
